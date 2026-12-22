@@ -1,5 +1,7 @@
 # Inventory Coverage & Delivery Risk
+## Dashboard Preview
 
+![Inventory Coverage & Delivery Risk dashboard](supply_chain_dashboard.png)
 ## Objective
 Identify products that may run out before their next expected delivery.
 
